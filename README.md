@@ -1,16 +1,19 @@
-## Hi there 👋
+# Williams Caldera
 
-<!--
-**williamscaldera/williamscaldera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Consultor en seguridad corporativa · CISSP · Coach certificado
 
-Here are some ideas to get you started:
+**Seguridad convergente + IA aplicada a la operación**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Más de tres décadas en seguridad corporativa —gestión de riesgos, CCTV, control de acceso, procedimientos y gestión de crisis—. La práctica actual incorpora inteligencia artificial aplicada a la operación y el análisis de riesgo global.
+
+## Qué encontrará aquí
+
+- [Sitio profesional](https://williamscaldera.github.io)
+- [Recursos genéricos gratuitos](https://github.com/williamscaldera/recursos-seguridad-corporativa)
+- [Herramientas pequeñas con IA](https://github.com/williamscaldera/herramientas-ia-seguridad)
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/williamscaldera/) · [X](https://x.com/williamsjcal) · Boletín [Riesgo Global](https://riesgoglobal.substack.com)
+
+<sub>Convergent security and practical AI, applied to operations and global risk.</sub>
